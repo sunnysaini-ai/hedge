@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
+import SiteHeader from "./SiteHeader";
 
-const DESCRIPTION = "Free, open, auditable US polling averages — no forecasts.";
+const DESCRIPTION = "Free, open tools: auditable US polling averages and a private best-card picker.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://choosehedge.com"),
   title: {
-    default: "Hedge — US polling averages",
+    default: "Hedge",
     template: "%s — Hedge",
   },
   description: DESCRIPTION,
   openGraph: {
-    title: "Hedge — US polling averages",
+    title: "Hedge",
     description: DESCRIPTION,
     siteName: "Hedge",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hedge — US polling averages",
+    title: "Hedge",
     description: DESCRIPTION,
   },
 };
@@ -26,17 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        <header className="sitehead">
-          <div className="sitehead-inner">
-            <a href="/" className="sitehead-brand">Hedge</a>
-            <nav className="sitehead-nav">
-              <a href="/election-day" className="sitehead-live">Election night</a>
-              <a href="/pollsters">Pollsters</a>
-              <a href="/methodology">Methodology</a>
-              <a href="/about">About</a>
-            </nav>
-          </div>
-        </header>
+        <SiteHeader />
         {children}
 
         <style>{`
@@ -52,6 +43,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             display:flex; align-items:center; justify-content:space-between; gap:16px; }
           .sitehead-brand { font-weight:700; font-size:.95rem; color:var(--text-primary);
             text-decoration:none; }
+          .sitehead-brandwrap { display:flex; align-items:baseline; gap:6px; }
+          .sitehead-sep { color:var(--line); }
+          .sitehead-sub { font-weight:600; font-size:.95rem; color:var(--text-secondary); text-decoration:none; }
           .sitehead-nav { display:flex; gap:18px; flex-wrap:wrap; }
           .sitehead-nav a { color:var(--text-secondary); text-decoration:none; font-size:.84rem; }
           .sitehead-nav a:hover { color:var(--text-primary); text-decoration:underline; }

@@ -6,7 +6,7 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <main className="wrap">
-      <a className="back" href="/">← Hedge</a>
+      <a className="back" href="/polls">← Hedge</a>
 
       <header>
         <h1>About</h1>

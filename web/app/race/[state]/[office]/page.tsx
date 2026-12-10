@@ -404,7 +404,7 @@ export default async function RacePage({ params }: { params: Params }) {
     <main className="wrap">
       <header>
         <p className="backrow">
-          <a className="back" href="/">← All races</a>
+          <a className="back" href="/polls">← All races</a>
         </p>
         <h1>
           {stateName} {officeLabel} 2026

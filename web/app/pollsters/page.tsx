@@ -41,7 +41,7 @@ export default async function PollstersPage() {
     <main className="wrap">
       <header>
         <p className="back">
-          <Link href="/">← Hedge</Link>
+          <Link href="/polls">← Hedge</Link>
         </p>
         <h1>Pollster registry</h1>
         <p className="note">
